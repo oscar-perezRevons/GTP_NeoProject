@@ -1,0 +1,39 @@
+# Entornos virtuales
+venv/
+.env/
+*.env
+
+# Archivos de caché y locks
+__pycache__/
+*.pyc
+*.pyo
+*.lock
+
+# Archivos y carpetas de datasets y modelos pesados
+*.txt
+*.jsonl
+*.pt
+*.ckpt
+*.h5
+*.bin
+
+# Específicos de tu proyecto
+cached_lm_GPT2TokenizerFast_128_dataset_finetune.txt
+cached_lm_GPT2TokenizerFast_128_dataset_finetune.txt.lock
+dataset_finetune.txt
+datos_turismo.jsonl
+gptneo-llm/
+gptneo-finetune/
+
+# Archivos de entrenamiento/modelos
+models/
+outputs/
+checkpoints/
+
+# Archivos temporales
+*.log
+
+# Archivos de usuario/editor
+.DS_Store
+*.swp
+*.swo
